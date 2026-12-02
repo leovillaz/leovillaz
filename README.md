@@ -89,16 +89,16 @@ Hoje concentro grande parte do meu trabalho em algo que sempre fez parte da minh
 | Domínio | Tecnologias / Ferramentas |
 |---|---|
 | 🖥️ **Sistemas & Servidores** | `Windows Server` · `Linux` · `IIS` |
-| 🌐 **Infraestrutura & Redes** | `LAN/WAN` · `VPN` · `SFTP` · `Fortigate` · `IpTables` · Cabeamento Estruturado · Fibra Óptica |
-| 🔐 **Segurança & Observabilidade** | `SIEM` · `Splunk` · `Datadog` · `Elastic` · Troubleshooting · Monitoramento |
-| ☁️ **Cloud & Containers** | `Azure` · `AWS` · Cloud privada · `Docker` |
+| 🌐 **Infraestrutura & Redes** | `LAN/WAN` · `VPN` · `SFTP` · `Fortigate` · `IpTables` · `Cabeamento Estruturado` · `Fibra Óptica` |
+| 🔐 **Segurança & Observabilidade** | `SIEM` · `Splunk` · `Datadog` · `Elastic` · `Troubleshooting` · `Monitoramento` |
+| ☁️ **Cloud & Containers** | `Azure` · `AWS` · `Cloud privada` · `Docker` |
 | 🗄️ **Dados** | `SQL Server` · `HFSQL` · `PostgreSQL` |
-| ⚡ **Automação** | `PowerShell` · `Batch` · scripts e rotinas operacionais |
+| ⚡ **Automação** | `PowerShell` · `Batch` · `scripts e rotinas operacionais` |
 | 💻 **Desenvolvimento** | `TypeScript` · `Node.js` · `WinDev/WLanguage` |
 | 📱 **Apps** | `Dart` · `Flutter` · `Firebase` |
 | 🎮 **Game Dev** | `Unity` · `C#` · `Aseprite` |
-| 🧬 **Engenharia & Versionamento** | `Git` · `GitHub` · documentação técnica · workflows |
-| 🤖 **IA aplicada** | IA local · agentes · RAG · evals · ferramentas assistidas por IA |
+| 🧬 **Engenharia & Versionamento** | `Git` · `GitHub` · `documentação técnica` · `workflows` |
+| 🤖 **IA aplicada** | `IA local` · `agentes` · `RAG` · `evals` · `ferramentas assistidas por IA` |
 
 ---
 
@@ -201,16 +201,16 @@ Today, much of my work revolves around something that has always shaped the way 
 | Domain | Technologies / Tools |
 |---|---|
 | 🖥️ **Systems & Servers** | `Windows Server` · `Linux` · `IIS` |
-| 🌐 **Infrastructure & Networking** | `LAN/WAN` · `VPN` · `SFTP` · `Fortigate` · `IpTables` · Structured Cabling · Fiber Optics |
-| 🔐 **Security & Observability** | `SIEM` · `Splunk` · `Datadog` · `Elastic` · Troubleshooting · Monitoring |
-| ☁️ **Cloud & Containers** | `Azure` · `AWS` · Private Cloud · `Docker` |
+| 🌐 **Infrastructure & Networking** | `LAN/WAN` · `VPN` · `SFTP` · `Fortigate` · `IpTables` · `Structured Cabling` · `Fiber Optics` |
+| 🔐 **Security & Observability** | `SIEM` · `Splunk` · `Datadog` · `Elastic` · `Troubleshooting` · `Monitoring` |
+| ☁️ **Cloud & Containers** | `Azure` · `AWS` · `Private Cloud` · `Docker` |
 | 🗄️ **Data** | `SQL Server` · `HFSQL` · `PostgreSQL` |
-| ⚡ **Automation** | `PowerShell` · `Batch` · operational scripts and routines |
+| ⚡ **Automation** | `PowerShell` · `Batch` · `operational scripts and routines` |
 | 💻 **Development** | `TypeScript` · `Node.js` · `WinDev/WLanguage` |
 | 📱 **Apps** | `Dart` · `Flutter` · `Firebase` |
 | 🎮 **Game Dev** | `Unity` · `C#` · `Aseprite` |
-| 🧬 **Engineering & Version Control** | `Git` · `GitHub` · technical documentation · workflows |
-| 🤖 **Applied AI** | Local AI · agents · RAG · evals · AI-assisted tooling |
+| 🧬 **Engineering & Version Control** | `Git` · `GitHub` · `technical documentation` · `workflows` |
+| 🤖 **Applied AI** | `Local AI` · `agents` · `RAG` · `evals` · `AI-assisted tooling` |
 
 ---
 
